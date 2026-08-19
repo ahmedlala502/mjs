@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+tsconfig.tsbuildinfo
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS cruft
+.DS_Store
+Thumbs.db
+
+# Scratch / dev-only
+tmp/
+
+# AI tool harnesses & rule files — not part of this app
+.claude/
+agent-harnesses/
+.clinerules
+.cursorrules
+.cursor/
+.junie/
+.reasonix/
+.roo/
+.windsurf/
+.windsurfrules
+AGENTS.md
+CONVENTIONS.md
+GEMINI.md
+.github/copilot-instructions.md
+
+# Standalone exports / working files — not part of the app build
+MJS.xlsx
+MJS_TryGC_Client.html
+artifact-*.html
+
+# Misc stray files
+）
